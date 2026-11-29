@@ -16,7 +16,7 @@ libc = "0.2.191"
 # "static": xz immer aus dem Quellcode einbauen. Ohne das nutzt liblzma-sys ein per pkg-config
 # gefundenes System-xz (z. B. auf CI-Runnern), und die von Xcode gelinkte Bibliothek hat dann keine lzma-Symbole.
 liblzma = { version = "0.4.9", features = ["static"] }
-sevenz-rust2 = { version = "0.25", features = ["aes256", "compress"] }
+sevenz-rust2 = { version = "0.26", features = ["aes256", "compress"] }
 tar = "0.4.46"
 thiserror = "2.0.21"
 unrar = "0.5.8"
